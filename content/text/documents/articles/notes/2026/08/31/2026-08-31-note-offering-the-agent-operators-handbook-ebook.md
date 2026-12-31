@@ -12,45 +12,34 @@ tags:
 
 ## The offer
 
-**The Agent Operator's Handbook: A Field Guide to Dispatching, Steering,
+**The Agent Operator's Handbook:
+A Field Guide to Dispatching, Steering,
 and Recovering Multiple AI Coding Agents at Once** -- a ~16,400-word,
-12-section ebook (front matter, nine teaching chapters, a real anonymized
-case study, a team-scaling chapter, a glossary, and a five-template
-appendix) for anyone who already runs more than one AI coding agent and
-keeps finding out the hard way what breaks.
+12-section ebook (front matter, nine teaching chapters, a real anonymized case study, a team-scaling chapter, a glossary, and a five-template appendix) for anyone who already runs more than one AI coding agent and keeps finding out the hard way what breaks.
 
-This is the discipline-for-operators book decided for the first
-knowledge-products SKU beside the existing **Multi-Agent Operating
-Discipline for Teams** cohort in this section. It harvests the cohort's
-own curriculum, the `dispatch-agents` house skill, and the
-`agent-dispatch-discipline-plugin`'s already leak-checked, public-safe
-skill content -- adapted into real chapters with worked examples, not
-re-authored from a blank page. Source: `content/books/
-the-agent-operators-handbook/` (12 Markdown files, `00-` through `12-`
-prefix order). Build pipeline: `scripts/build-ebook.mjs`.
+This is the discipline-for-operators book decided for the first knowledge-products SKU beside the existing **Multi-Agent Operating Discipline for Teams** cohort in this section.
+It harvests the cohort's own curriculum, the `dispatch-agents` house skill, and the `agent-dispatch-discipline-plugin`'s already leak-checked, public-safe skill content -- adapted into real chapters with worked examples, not re-authored from a blank page.
+Source:
+`content/books/
+the-agent-operators-handbook/` (12 Markdown files, `00-` through `12-` prefix order).
+Build pipeline:
+`scripts/build-ebook.mjs`.
 
 - **Format:** EPUB + PDF, one-time digital purchase.
 - **Price:** $29 (see pricing rationale below).
 - **Audience:** the same buyer as the cohort -- an engineering lead,
   solo technical founder, or developer already paying for Claude Code,
-  Codex, or a comparable agentic coding subscription, who runs more than
-  one agent at a time and has zero house/561-Group context.
-- **Identity:** published under the 561 Group imprint (same decision as
-  the cohort's "named-rails vs x402" call -- see that note for the
-  reasoning this SKU inherits).
+  Codex, or a comparable agentic coding subscription, who runs more than one agent at a time and has zero house/561-Group context.
+- **Identity:** published under the 561 Group imprint (same decision as the cohort's "named-rails vs x402" call -- see that note for the reasoning this SKU inherits).
 
 ## Our own storefront, not a marketplace (meet-then-beat)
 
-The channel decision for this SKU differs from the cohort's precedent. The house doctrine
-(`meet-then-beat` skill, specified 2026-09-01) holds that a house
-surface sharing a category with a named incumbent must name it, measure
-its capability surface from its own current docs, meet the gaps our
-buyer actually needs, and beat it on a differentiator the incumbent
-cannot structurally copy -- never merely feed the incumbent. The
-standing precedent is play.561.group vs itch.io; the same doctrine
-applies here to digital-goods checkout: **our own storefront is
-PRIMARY, not Gumroad.** Gumroad, Lemon Squeezy, and Payhip are researched
-below as the incumbent capability census, not as the selling channel.
+The channel decision for this SKU differs from the cohort's precedent.
+The house doctrine (`meet-then-beat` skill, specified 2026-09-01) holds that a house surface sharing a category with a named incumbent must name it, measure its capability surface from its own current docs, meet the gaps our buyer actually needs, and beat it on a differentiator the incumbent cannot structurally copy -- never merely feed the incumbent.
+The standing precedent is play.561.group vs itch.io;
+the same doctrine applies here to digital-goods checkout:
+**our own storefront is PRIMARY, not Gumroad.**
+Gumroad, Lemon Squeezy, and Payhip are researched below as the incumbent capability census, not as the selling channel.
 
 ### Incumbents measured (WebFetch/WebSearch, cited, dated 2026-08-31)
 
@@ -123,35 +112,24 @@ stays a real, honestly-stated gap:
 ### BEAT: the differentiator Gumroad cannot structurally copy
 
 A marketplace platform sells opaque files from an opaque pipeline --
-buyers have no way to verify what they're actually getting matches any
-particular claimed source. This storefront can ship something no
-marketplace listing can: **a public, hash-verified build record.** Every
-release states the exact source commit, the exact `pandoc` build command
-run (see `scripts/build-ebook.mjs`), and the exact SHA-256 of the
-resulting EPUB and PDF -- so a buyer, or anyone reviewing the offer
-before buying, can independently confirm the bytes they'd receive were
-produced from the exact, publicly inspectable Markdown source in this
-change, not from an opaque upload nobody can check. Gumroad has no
-access to our source tree and no reason to build this; it is the same
-receipts/provenance move the house makes everywhere else (dated records,
-verifiable build state), applied to a commercial product for the first
-time. This differentiator ships with the first release, not as a later
-add-on.
+buyers have no way to verify what they're actually getting matches any particular claimed source.
+This storefront can ship something no marketplace listing can:
+**a public, hash-verified build record.**
+Every release states the exact source commit, the exact `pandoc` build command run (see `scripts/build-ebook.mjs`), and the exact SHA-256 of the resulting EPUB and PDF -- so a buyer, or anyone reviewing the offer before buying, can independently confirm the bytes they'd receive were produced from the exact, publicly inspectable Markdown source in this change, not from an opaque upload nobody can check.
+Gumroad has no access to our source tree and no reason to build this;
+it is the same receipts/provenance move the house makes everywhere else (dated records,
+verifiable build state), applied to a commercial product for the first time.
+This differentiator ships with the first release, not as a later add-on.
 
 ## Pricing rationale
 
-**$29, fixed, one-time.** Positioned between the PWYW-floor prompt packs
-($0-45) and the two priced-comparable full playbooks ($57 fixed for a
-comparable-scope Claude Code playbook, $360 for an unrelated bundled
-product) found live on Gumroad above. At ~16,400 words across twelve
-sections with five reusable templates and one real, dated case study --
-genuinely more structured than the PWYW prompt-pack tier and
-comparable in scope to the $57 "OpenClaw + Claude Code" playbook -- $29
-prices below every fixed-price comparable found, deliberately, for the
-same reason the cohort priced below its own comparables: this is a first
-release with no completion or review track record yet. Net per sale
-after Stripe's 2.9% + $0.30: **$27.86** (before any VAT/tax remittance
-obligation described in the meet-gap table).
+**$29, fixed, one-time.**
+Positioned between the PWYW-floor prompt packs ($0-45) and the two priced-comparable full playbooks ($57 fixed for a comparable-scope Claude Code playbook, $360 for an unrelated bundled product) found live on Gumroad above.
+At ~16,400 words across twelve sections with five reusable templates and one real, dated case study --
+genuinely more structured than the PWYW prompt-pack tier and comparable in scope to the $57 "OpenClaw + Claude Code" playbook -- $29 prices below every fixed-price comparable found, deliberately, for the same reason the cohort priced below its own comparables:
+this is a first release with no completion or review track record yet.
+Net per sale after Stripe's 2.9% + $0.30:
+**$27.86** (before any VAT/tax remittance obligation described in the meet-gap table).
 
 ## Funnel: ads under an assumed monthly budget, and the honest math
 
@@ -177,29 +155,17 @@ exists yet to cite.
 | $300 | 200 | 2.0 | 4.0 | 10.0 | $279 | 10.8 |
 | $1,000 | 666 | 6.7 | 13.3 | 33.3 | $928 | 35.9 |
 
-**The honest reading of this table:** at the researched developer-CPC
-rate and any conversion assumption below 5%, cold paid-traffic
-acquisition for a single $29 ebook does not clearly break even at any
-of these three budget levels -- $100/month at 1-2% conversion loses
-money outright; even $1,000/month needs conversion nearer 5-6% just to
-clear its own ad spend, before counting the time cost of running the
-campaign. This is a real finding, not a reason to inflate the conversion
-assumption to make the table look better.
+**The honest reading of this table:**
+at the researched developer-CPC rate and any conversion assumption below 5%, cold paid-traffic acquisition for a single $29 ebook does not clearly break even at any of these three budget levels -- $100/month at 1-2% conversion loses money outright;
+even $1,000/month needs conversion nearer 5-6% just to clear its own ad spend, before counting the time cost of running the campaign.
+This is a real finding, not a reason to inflate the conversion assumption to make the table look better.
 
-**What this means for the actual first move:** paid cold-traffic
-acquisition is not the primary channel for this SKU's launch. The
-cohort's own funnel research (this section's 2026-08-31 cohort note)
-already identified r/ClaudeCode (~395,000 members), r/ClaudeAI (part of
-a 740,000-member community), and Latent Space as places the exact buyer
-segment already congregates at zero acquisition cost -- the same
-research applies unchanged to this ebook, since it's the same buyer.
-**Primary channel: organic posts to r/ClaudeCode and the cohort's own
-existing funnel surfaces, at $0 CPC.** An assumed monthly ad budget, once
-one exists, is better spent as **retargeting spend against warm traffic**
-(visitors who reached the landing page but didn't buy) rather than cold
-prospecting -- retargeting CPCs run meaningfully lower and conversion
-meaningfully higher than cold acquisition, which is exactly what the
-table above shows cold acquisition struggling to clear.
+**What this means for the actual first move:**
+paid cold-traffic acquisition is not the primary channel for this SKU's launch.
+The cohort's own funnel research (this section's 2026-08-31 cohort note) already identified r/ClaudeCode (~395,000 members), r/ClaudeAI (part of a 740,000-member community), and Latent Space as places the exact buyer segment already congregates at zero acquisition cost -- the same research applies unchanged to this ebook, since it's the same buyer.
+**Primary channel:
+organic posts to r/ClaudeCode and the cohort's own existing funnel surfaces, at $0 CPC.**
+An assumed monthly ad budget, once one exists, is better spent as **retargeting spend against warm traffic** (visitors who reached the landing page but didn't buy) rather than cold prospecting -- retargeting CPCs run meaningfully lower and conversion meaningfully higher than cold acquisition, which is exactly what the table above shows cold acquisition struggling to clear.
 
 ## Landing page copy (draft)
 
@@ -248,11 +214,8 @@ download matches the source, not just take our word for it.
 **Engineering -- delivered in this change, all on disk:**
 
 - The book's Markdown source (`content/books/the-agent-operators-
-  handbook/`, 12 files, ~16,400 words) and its build pipeline
-  (`scripts/build-ebook.mjs`), producing a real EPUB and PDF via
-  `pandoc` (see the build receipt below for hashes and sizes).
-- This landing/offer note, including the meet-gap table, pricing
-  rationale, and funnel math.
+  handbook/`, 12 files, ~16,400 words) and its build pipeline (`scripts/build-ebook.mjs`), producing a real EPUB and PDF via `pandoc` (see the build receipt below for hashes and sizes).
+- This landing/offer note, including the meet-gap table, pricing rationale, and funnel math.
 - The dated launch-state record seeded through
   `@red-cup-engineering/semantic-record-journal-service`.
 
@@ -265,25 +228,20 @@ download matches the source, not just take our word for it.
   runbook step assumed; full payout verification depends on Stripe's own
   KYC review timeline and is not guaranteed same-day.
 - Standing up the actual storefront page and its Checkout-session /
-  webhook-fulfillment Worker on an existing Cloudflare-served house
-  property (the meet-gap table above names the exact shape; no such
-  Worker exists yet).
-- Deciding whether and when to add Stripe Tax, and at what registration
-  threshold VAT/GST obligations actually trigger for this product's
-  buyer geography -- a real compliance decision, not an engineering one.
-- Posting the organic first-move content to r/ClaudeCode or any other
-  channel.
+  webhook-fulfillment Worker on an existing Cloudflare-served house property (the meet-gap table above names the exact shape;
+  no such Worker exists yet).
+- Deciding whether and when to add Stripe Tax, and at what registration threshold VAT/GST obligations actually trigger for this product's buyer geography -- a real compliance decision, not an engineering one.
+- Posting the organic first-move content to r/ClaudeCode or any other channel.
 
 ## Launch steps
 
-1. **List it on a merchant-of-record platform.** Gumroad or Lemon Squeezy
-   sells the EPUB and PDF at $29 today. The platform collects and remits
-   VAT and GST, so no tax registration is needed first. The house
-   storefront follows once live Stripe keys are in its deployed Worker.
-2. **Ship the draft.** `content/books/the-agent-operators-handbook/` has
-   real chapters, worked examples, a case study, and five templates, and
-   it has been leak-checked. Each reader's question becomes the next
-   edition's fix, and buyers get updates free.
-3. **Post it where the readers are.** Post to r/ClaudeCode and the Latent
-   Space community, and from the founder's accounts, with a free chapter as
-   the hook.
+1. **List it on a merchant-of-record platform.**
+   Gumroad or Lemon Squeezy sells the EPUB and PDF at $29 today.
+   The platform collects and remits VAT and GST, so no tax registration is needed first.
+   The house storefront follows once live Stripe keys are in its deployed Worker.
+2. **Ship the draft.**
+   `content/books/the-agent-operators-handbook/` has real chapters, worked examples, a case study, and five templates,
+   and it has been leak-checked.
+   Each reader's question becomes the next edition's fix, and buyers get updates free.
+3. **Post it where the readers are.**
+   Post to r/ClaudeCode and the Latent Space community, and from the founder's accounts, with a free chapter as the hook.

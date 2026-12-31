@@ -5,8 +5,7 @@ description: "Follow a request for a Causeway AI Curriculum product through the 
 
 # Operate one AI Curriculum product and fulfillment
 
-Follow a request for a Causeway AI Curriculum product through the offer or
-sample, production, and delivery.
+Follow a request for a Causeway AI Curriculum product through the offer or sample, production, and delivery.
 
 This is the **existing** Causeway Artificial Intelligence Curriculum Enterprise's product-and-fulfillment method. It is offered by the `curriculum-learning-product-lead` office in this same source. It does **not** appoint that office's holder, authorize a payment channel, create a second seller, commission a new general-purpose framework, or convert a ChatGPT message into a native Run. The customer, rightful seller, source, legal authority, and receiving party remain distinct.
 

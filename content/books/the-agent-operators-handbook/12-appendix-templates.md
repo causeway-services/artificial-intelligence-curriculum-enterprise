@@ -4,10 +4,9 @@ title: "Appendix: Five Templates"
 
 # Appendix: Five Templates
 
-Five reusable artifacts, one per core discipline. Copy these, strip the
-bracketed placeholders, and adapt the wording to your own workflow — none
-of this requires any particular tool, only the habit of filling in every
-field before you dispatch, steer, recover, receive, or coordinate.
+Five reusable artifacts, one per core discipline.
+Copy these, strip the bracketed placeholders, and adapt the wording to your own workflow —
+none of this requires any particular tool, only the habit of filling in every field before you dispatch, steer, recover, receive, or coordinate.
 
 ## 1. The brief template
 
@@ -128,11 +127,11 @@ this manifest before resuming.
 
 ---
 
-That's the whole discipline. None of it requires a framework, a new
-tool, or a platform migration — it requires writing four extra sentences
-before you dispatch, four more before you accept a report, and four more
-when a session ends. The cost is measured in minutes. The failure modes
-it prevents — redone work, silently overwritten files, a "done" that
-wasn't true, five services quietly repointed at dead servers — are
-measured in hours, at minimum, and sometimes in the credibility of
-whatever "done" claim you forward next.
+That's the whole discipline.
+None of it requires a framework, a new tool, or a platform migration —
+it requires writing four extra sentences before you dispatch, four more before you accept a report, and four more
+when a session ends.
+The cost is measured in minutes.
+The failure modes it prevents —
+redone work, silently overwritten files, a "done" that wasn't true, five services quietly repointed at dead servers —
+are measured in hours, at minimum, and sometimes in the credibility of whatever "done" claim you forward next.
